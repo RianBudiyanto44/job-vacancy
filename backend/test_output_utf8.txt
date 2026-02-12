@@ -1,0 +1,120 @@
+﻿
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_create_a_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_list_vacancies(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_search_vacancy_by_title(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_show_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_update_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_delete_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_validates_required_fields_when_creating_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   PASS  Tests\Feature\ExampleTest
+  Γ£ô the appliΓÇª 0.37s  
+
+   FAIL  Tests\Feature\VacancyApiTest
+  Γ£ô it can crΓÇª 0.80s  
+  Γ¿» it can liΓÇª 0.04s  
+  Γ¿» it can seΓÇª 0.02s  
+  Γ¿» it can shΓÇª 0.02s  
+  Γ¿» it can upΓÇª 0.02s  
+  Γ¿» it can deΓÇª 0.02s  
+  Γ£ô it validaΓÇª 0.03s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    Error   
+  Class "Database\Factories\VacancyFactory" not found
+
+  at vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+    946Γûò     public static function factoryForModel(string $modelName)
+    947Γûò     {
+    948Γûò         $factory = static::resolveFactoryName($modelName);
+    949Γûò 
+  Γ₧£ 950Γûò         return $factory::new();
+    951Γûò     }
+    952Γûò 
+    953Γûò     /**
+    954Γûò      * Specify the callback that should be invoked to guess factory names based on dynamic relationship names.
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+  2   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\HasFactory.php:21
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    Error   
+  Class "Database\Factories\VacancyFactory" not found
+
+  at vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+    946Γûò     public static function factoryForModel(string $modelName)
+    947Γûò     {
+    948Γûò         $factory = static::resolveFactoryName($modelName);
+    949Γûò 
+  Γ₧£ 950Γûò         return $factory::new();
+    951Γûò     }
+    952Γûò 
+    953Γûò     /**
+    954Γûò      * Specify the callback that should be invoked to guess factory names based on dynamic relationship names.
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+  2   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\HasFactory.php:21
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    Error   
+  Class "Database\Factories\VacancyFactory" not found
+
+  at vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+    946Γûò     public static function factoryForModel(string $modelName)
+    947Γûò     {
+    948Γûò         $factory = static::resolveFactoryName($modelName);
+    949Γûò 
+  Γ₧£ 950Γûò         return $factory::new();
+    951Γûò     }
+    952Γûò 
+    953Γûò     /**
+    954Γûò      * Specify the callback that should be invoked to guess factory names based on dynamic relationship names.
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+  2   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\HasFactory.php:21
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    Error   
+  Class "Database\Factories\VacancyFactory" not found
+
+  at vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+    946Γûò     public static function factoryForModel(string $modelName)
+    947Γûò     {
+    948Γûò         $factory = static::resolveFactoryName($modelName);
+    949Γûò 
+  Γ₧£ 950Γûò         return $factory::new();
+    951Γûò     }
+    952Γûò 
+    953Γûò     /**
+    954Γûò      * Specify the callback that should be invoked to guess factory names based on dynamic relationship names.
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+  2   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\HasFactory.php:21
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILEDΓÇª    Error   
+  Class "Database\Factories\VacancyFactory" not found
+
+  at vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+    946Γûò     public static function factoryForModel(string $modelName)
+    947Γûò     {
+    948Γûò         $factory = static::resolveFactoryName($modelName);
+    949Γûò 
+  Γ₧£ 950Γûò         return $factory::new();
+    951Γûò     }
+    952Γûò 
+    953Γûò     /**
+    954Γûò      * Specify the callback that should be invoked to guess factory names based on dynamic relationship names.
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:950
+  2   vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\HasFactory.php:21
+
+
+  Tests:    5 failed, 3 passed (11 assertions)
+  Duration: 1.61s
+

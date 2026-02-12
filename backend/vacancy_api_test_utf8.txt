@@ -1,0 +1,84 @@
+﻿
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_create_a_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_list_vacancies(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_search_vacancy_by_title(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_show_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_update_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_can_delete_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::it_validates_required_fields_when_creating_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::job_seeker_cannot_create_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::recruiter_cannot_update_others_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   WARN  Metadata found in doc-comment for method Tests\Feature\VacancyApiTest::recruiter_cannot_delete_others_vacancy(). Metadata in doc-comments is deprecated and will no longer be supported in PHPUnit 12. Update your test code to use attributes instead.
+
+   FAIL  Tests\Feature\VacancyApiTest
+  Γ£ô it can crΓÇª 1.85s  
+  Γ£ô it can liΓÇª 0.07s  
+  Γ£ô it can seΓÇª 0.04s  
+  Γ£ô it can shΓÇª 0.06s  
+  Γ£ô it can upΓÇª 0.05s  
+  Γ£ô it can deΓÇª 0.05s  
+  Γ£ô it validaΓÇª 0.05s  
+  Γ¿» job seekeΓÇª 0.06s  
+  Γ£ô recruiterΓÇª 0.05s  
+  Γ£ô recruiterΓÇª 0.03s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FΓÇª   
+  Expected response status code [403] but received 422.
+Failed asserting that 422 is identical to 403.
+
+The following errors occurred during the last request:
+
+{
+    "message": "The title field is required. (and 7 more errors)",
+    "errors": {
+        "title": [
+            "The title field is required."
+        ],
+        "company_name": [
+            "The company name field is required."
+        ],
+        "location": [
+            "The location field is required."
+        ],
+        "employment_type": [
+            "The employment type field is required."
+        ],
+        "description": [
+            "The description field is required."
+        ],
+        "position": [
+            "The position field is required."
+        ],
+        "candidates_needed": [
+            "The candidates needed field is required."
+        ],
+        "min_experience": [
+            "The min experience field is required."
+        ]
+    }
+}
+
+  at tests\Feature\VacancyApiTest.php:151
+    147Γûò         $seeker = \App\Models\User::factory()->create(['role' => 'job_seeker']);
+    148Γûò 
+    149Γûò         $response = $this->actingAs($seeker)->postJson('/api/v1/vacancies', []);
+    150Γûò 
+  Γ₧£ 151Γûò         $response->assertStatus(403);
+    152Γûò     }
+    153Γûò 
+    154Γûò     /** @test */
+    155Γûò     public function recruiter_cannot_update_others_vacancy()
+
+
+  Tests:    1 failed, 9 passed (29 assertions)
+  Duration: 2.52s
+
